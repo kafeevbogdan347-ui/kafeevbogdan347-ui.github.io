@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kafeevbogdan347-ui.github.io/asosh-timer-site/sitemap.xml
